@@ -1,0 +1,1 @@
+{ "name": "season-pet", "version": "0.1.0", "description": "Mèo tam thể sống trên ô nhập của Claude Code: tự chơi, tự ngủ, phản ứng khi bạn gõ và khi Claude làm việc.", "types": "./types/index.d.ts" }

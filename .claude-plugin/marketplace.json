@@ -1,0 +1,8 @@
+{
+  "name": "claude-season-mods",
+  "owner": { "name": "nguyen22-es" },
+  "plugins": [
+    { "name": "season-theme", "source": "./season-theme", "description": "Cảnh lễ hội bốn mùa, tự luân phiên theo mùa" },
+    { "name": "season-pet", "source": "./season-pet", "description": "Mèo tam thể sống trên ô nhập, phản ứng theo việc Claude đang làm" }
+  ]
+}

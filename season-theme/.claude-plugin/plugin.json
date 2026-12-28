@@ -1,0 +1,1 @@
+{ "name": "season-theme", "version": "0.1.0", "description": "Giao diện lễ hội bốn mùa cho Claude Code, tự luân phiên theo mùa; /season-theme để chuyển cảnh.", "types": "./types/index.d.ts" }
